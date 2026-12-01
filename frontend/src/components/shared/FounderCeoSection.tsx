@@ -150,7 +150,7 @@ export default function FounderCeoSection({
                 className="relative rounded-2xl overflow-hidden border border-white/[0.12] transition-all duration-700 shadow-[0_25px_60px_rgba(0,0,0,0.85)] bg-[#0a0d14] group ceo-portrait-frame"
               >
                 <img
-                  src="/images/ceo-vivek-mishra.jpg?v=real-ceo"
+                  src="/images/ceo-vivek-mishra.jpg?v=ceo-2026"
                   alt="Mr. Vivek Mishra - Founder & CEO of Shivmax Real Estate Private Limited"
                   className="w-full h-[520px] sm:h-[580px] lg:h-[600px] object-cover object-top filter brightness-[1.02] contrast-[1.03] transition-all duration-700 ease-out"
                 />
